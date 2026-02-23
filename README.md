@@ -32,6 +32,14 @@ EVTracker/
   Utilities/
     Theme.swift
     Formatters.swift
+  Resources/
+    Info.plist
+ios/
+  ExportOptions-AdHoc.plist
+  INSTALL_ON_IPHONE.md
+scripts/
+  build_ipa.sh
+project.yml
 ```
 
 ## Highlights
@@ -41,6 +49,20 @@ EVTracker/
 - **Auto cost calculation** (`units × cost per unit`) in both view model and model accessor.
 - **Dashboard metrics + charts** using Apple's `Charts` framework.
 - **Future-ready entities** for multi-vehicle support and extension points for CSV export/cloud sync.
+- **Install-ready pipeline** to generate a signed `.ipa` for iPhone testing.
+
+## Build installable iPhone package (.ipa)
+
+> Requires macOS with Xcode and Apple code-signing configured.
+
+1. Install project generator:
+   - `brew install xcodegen`
+2. Set your Apple Team ID in `ios/ExportOptions-AdHoc.plist`.
+3. Run:
+   - `./scripts/build_ipa.sh`
+4. Install resulting file `build/export/EVTracker.ipa` via Apple Configurator or Xcode Devices.
+
+Detailed steps: `ios/INSTALL_ON_IPHONE.md`.
 
 ## Notes
 

@@ -1,0 +1,30 @@
+name: EVTracker
+options:
+  createIntermediateGroups: true
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.example.EVTracker
+    SWIFT_VERSION: 5.10
+    IPHONEOS_DEPLOYMENT_TARGET: 17.0
+packages: {}
+targets:
+  EVTracker:
+    type: application
+    platform: iOS
+    sources:
+      - path: EVTracker
+    settings:
+      base:
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: EVTracker/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: EV Tracker
+        UILaunchStoryboardName: ""
+        UIApplicationSupportsIndirectInputEvents: true
+        UIBackgroundModes: []
